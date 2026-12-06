@@ -663,7 +663,6 @@ const DEFAULT_MENU = {
           items: [
             { thc:"18%", name:"Amnesia / Silver", star:true, prices:[10,19,27.5,36,42.5], strength:2 },
             { thc:"20%", name:"Lemon Haze",         prices:[12,24,32,42.5,50], strength:3 },
-            { thc:"23%", name:"Crystal Haze",       prices:[15,28,40,50,55], strength:4 },
           ]
         }
       ]
@@ -684,10 +683,11 @@ const DEFAULT_MENU = {
           perGramOnly: true,
           items: [
             { thc:"20% Sativa", name:"Durban Poison",   perGram:10, strength:2 },
-            { thc:"24% Indica", name:"Alien OG",         perGram:12, sub:"Alien Kush x OG Kush", strength:3 },
-            { thc:"24% Hybrid", name:"Pinyatti",         perGram:12, sub:"Piña Açai x Zoap", soldOut:true, strength:3, isNew:true },
-            { thc:"24% Sativa", name:"Girl Scout Cookies", perGram:12, sub:"OG Kush x Durban Poison", isNew:true, strength:4 },
-            { thc:"23% – 29%",  name:"California Specials", sub:"Skilatti — Hybrid — 26% THC", perGram:15, strength:4 },
+            { thc:"24% Sativa", name:"Girl Scout Cookies", perGram:12, sub:"OG Kush x Durban Poison", strength:4 },
+            { thc:"24% Hybrid", name:"Pinyatti",         perGram:12, sub:"Piña Açai x Zoap", strength:3 },
+            { thc:"24% Hybrid", name:"Miami Vice",       perGram:12, sub:"Green Crush x Grapefruit", strength:3, isNew:true },
+            { thc:"23% Indica", name:"Blue Cheese Cake", perGram:12, sub:"Blueberry x Cheese", strength:3, isNew:true },
+            { thc:"23% – 29%",  name:"California Specials", sub:"Snowman — Hybrid — 26% THC", perGram:15, strength:4, isNew:true },
           ]
         }
       ]
@@ -701,7 +701,7 @@ const STORAGE_KEY = "cgg-menu-data-v1";
    standaarddata gebruikt in plaats van de verouderde opgeslagen data — dit
    voorkomt dat updates "niet lijken door te komen" op apparaten die het
    menu al eerder hebben geopend/bewerkt. */
-const MENU_VERSION = 6;
+const MENU_VERSION = 7;
 
 function loadMenu(){
   try{
