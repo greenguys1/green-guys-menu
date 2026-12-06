@@ -1124,7 +1124,7 @@ if (__qsMatch){
       }
       if (maxColH <= availH){ best = mid; lo = mid; } else { hi = mid; }
     }
-    tvMain.style.fontSize = best + "px";
+    tvMain.style.fontSize = (best * 0.9) + "px"; /* 0.9 = bewust ~10% kleiner dan maximaal */
     layoutTvZones();
 
     /* Verificatie na een ECHTE herteken-cyclus: sommige (kiosk-)browsers
@@ -1328,7 +1328,7 @@ setInterval(syncSoldOutFromSheet, 2 * 60 * 1000);
     if (!isTV && !forceOn && window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   } catch(e){}
 
-  var W = 0, H = 0, S = 1;
+  var W = 0, H = 0, S = 1, Q = isTV ? 0.5 : 1;
   var back = document.createElement("canvas"); back.id = "winter-snow-back";
   var front = document.createElement("canvas"); front.id = "winter-snow-front";
   var stage = document.getElementById("tv-stage");
@@ -1391,6 +1391,7 @@ setInterval(syncSoldOutFromSheet, 2 * 60 * 1000);
   function populate(){
     var area = Math.max(W * H, 300000), base = area / 21000;
     flakesBack = []; flakesFront = [];
+    if (isTV){ for (var j = 0; j < 30; j++) flakesBack.push(make("tiny")); for (j = 0; j < 12; j++) flakesBack.push(make("mid")); for (j = 0; j < 4; j++) flakesBack.push(make("crystal")); return; }
     var i, nT = Math.round(Math.min(base, 160)), nM = Math.round(nT * 0.45), nC = Math.round(Math.max(6, nT * 0.14)), nB = Math.round(Math.max(8, nT * 0.2)), nF = Math.round(nT * 0.45);
     for (i = 0; i < nT; i++) flakesBack.push(make("tiny"));
     for (i = 0; i < nM; i++) flakesBack.push(make("mid"));
@@ -1420,7 +1421,8 @@ setInterval(syncSoldOutFromSheet, 2 * 60 * 1000);
 
   function resize(){
     W = window.innerWidth || 1920; H = window.innerHeight || 1080; S = Math.max(0.6, H / 1080);
-    back.width = front.width = W; back.height = front.height = H;
+    back.width = front.width = Math.round(W * Q); back.height = front.height = Math.round(H * Q);
+    bctx.setTransform(Q, 0, 0, Q, 0, 0); fctx.setTransform(Q, 0, 0, Q, 0, 0);
     populate();
   }
   resize();
@@ -1449,12 +1451,12 @@ setInterval(syncSoldOutFromSheet, 2 * 60 * 1000);
   function frame(ts){
     requestAnimationFrame(frame);
     if (document.hidden) return;
-    if (ts - last < 32) return;
+    if (ts - last < (isTV ? 42 : 32)) return;
     var dt = last ? Math.min((ts - last) / 1000, 0.1) : 0.033;
     last = ts;
     var t = ts / 1000;
     draw(bctx, flakesBack, t, dt);
-    draw(fctx, flakesFront, t, dt);
+    if (flakesFront.length) draw(fctx, flakesFront, t, dt);
   }
   requestAnimationFrame(frame);
 })();
