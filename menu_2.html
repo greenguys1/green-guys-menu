@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Coffeeshop Green Guys — Menukaart</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Epilogue:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Epilogue:wght@400;500;600;700;800&family=Barlow+Condensed:wght@400;500;600;700&display=swap');
 
   :root{
     --bg-0: #0a201c;
@@ -118,10 +118,10 @@
   .ribbon::after{
     content: attr(data-sub);
     display:block;
-    font-family:'Space Mono', monospace;
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
     font-style:normal;
     font-weight:400;
-    font-size: 9.5px;
+    font-size: 12px;
     letter-spacing: 2.5px;
     text-transform: uppercase;
     color: rgba(241,246,240,0.65);
@@ -136,15 +136,18 @@
     table-layout: fixed;
   }
 
-  .price-table col.col-thc{ width: 15%; }
-  .price-table col.col-name{ width: 33%; }
-  .price-table col.col-gram{ width: 10.4%; }
+  .price-table col.col-thc{ width: 16%; }
+  .price-table col.col-name{ width: 38%; }
+  .price-table col.col-gram{ width: 9.2%; }
+  .price-table.pergram col.col-thc{ width: 24%; }
+  .price-table.pergram col.col-name{ width: 38%; }
 
   .price-table thead th{
-    font-family:'Space Mono', monospace;
-    font-size: clamp(10px,0.95vw,12px);
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-size: clamp(13px,1.2vw,16px);
+    font-variant-numeric: lining-nums tabular-nums;
     text-transform: uppercase;
-    letter-spacing: 1px;
+    letter-spacing: 1.5px;
     color: var(--accent);
     font-weight:700;
     text-align:center;
@@ -172,16 +175,19 @@
   .price-table tbody tr:nth-child(even){ background: rgba(255,255,255,0.025); }
   .price-table tbody tr:hover{ background: rgba(255,255,255,0.05); }
 
+  .thc-text{ white-space: nowrap; }
   .thc{
-    font-family:'Space Mono', monospace;
-    font-size: clamp(11px,1vw,13px);
-    font-weight:700;
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-size: clamp(14px,1.25vw,18px);
+    font-weight:600;
+    font-variant-numeric: lining-nums tabular-nums;
+    letter-spacing: 0.3px;
     color: #b9d6c4;
     padding-left: 4px !important;
   }
   .pname{
     font-weight:700;
-    font-size: clamp(15px,1.55vw,20px);
+    font-size: clamp(16px,1.6vw,23px);
     color: var(--cream);
   }
   .pname .star{ color: var(--free); }
@@ -194,10 +200,10 @@
   .pname-soldout-tag{
     display:inline-block;
     margin-left: 8px;
-    font-family:'Space Mono', monospace;
-    font-size: 0.62em;
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-size: 0.7em;
     font-weight:700;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.8px;
     text-transform: uppercase;
     color: #e05a4e;
     border: 1px solid #e05a4e;
@@ -208,10 +214,10 @@
   .pname-new-tag{
     display:inline-block;
     margin-left: 8px;
-    font-family:'Space Mono', monospace;
-    font-size: 0.62em;
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-size: 0.7em;
     font-weight:700;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.8px;
     text-transform: uppercase;
     color: var(--bg-0);
     background: linear-gradient(100deg, var(--mint-bright) 0%, #33b7ac 100%);
@@ -236,12 +242,13 @@
     color: var(--gold);
     vertical-align: middle;
   }
-  #tv-stage .strength-dots{ font-size: 0.55em; letter-spacing: 2.5px; }
+  #tv-stage .strength-dots{ font-size: 0.6em; letter-spacing: 2px; margin-left: 0.4em; }
   .price{
     text-align:center;
-    font-family:'Space Mono', monospace;
-    font-weight:700;
-    font-size: clamp(14px,1.35vw,18px);
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-weight:600;
+    font-variant-numeric: lining-nums tabular-nums;
+    font-size: clamp(18px,1.75vw,25px);
     color: var(--cream);
   }
   .price:last-child{ text-align:center; color: var(--gold); }
@@ -255,15 +262,15 @@
   .badge-free{
     color: var(--bg-0);
     background: linear-gradient(100deg, var(--free) 0%, #8fcf4a 100%);
-    font-size: clamp(10.5px,0.9vw,12.5px);
+    font-size: clamp(13px,1.05vw,15px);
     padding: 5px 11px;
     box-shadow: 0 3px 10px rgba(168,221,106,0.4);
   }
   .badge-highlight{
     color: var(--bg-0);
     background: linear-gradient(100deg, var(--gold) 0%, #d1ad4e 100%);
-    font-size: clamp(13px,1.2vw,16px);
-    padding: 5px 12px;
+    font-size: clamp(17px,1.5vw,21px);
+    padding: 3px 12px;
     box-shadow: 0 3px 10px rgba(231,200,106,0.45);
   }
   .price.perg{
@@ -274,8 +281,8 @@
   }
   .price.perg .unit{
     color: var(--muted);
-    font-weight:400;
-    font-size: 0.85em;
+    font-weight:500;
+    font-size: 0.8em;
     margin-left:4px;
   }
 
@@ -283,8 +290,8 @@
     position:relative; z-index:1;
     text-align:center;
     padding: 8px 20px 44px;
-    font-family:'Space Mono', monospace;
-    font-size: clamp(11px,1.1vw,13px);
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-size: clamp(14px,1.3vw,17px);
     letter-spacing: 1px;
     color: var(--gold);
   }
@@ -419,7 +426,7 @@
     border-radius: 6px;
     padding: 6px 7px;
     font-size: 12.5px;
-    font-family:'Space Mono', monospace;
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
   }
   .edit-item .flags{
     display:flex; gap:14px; align-items:center;
@@ -501,10 +508,10 @@
   #tv-stage .t-header{
     position:absolute; top:0; left:0; right:0;
     text-align:center;
-    padding: clamp(10px,1.6vh,22px) 20px clamp(6px,1vh,12px);
+    padding: clamp(6px,1vh,12px) 20px clamp(4px,0.6vh,8px);
   }
   #tv-stage .t-logo{
-    width: min(150px, 12vw);
+    width: min(112px, 9vw);
     height: auto;
     margin: 0 auto;
     display:block;
@@ -517,7 +524,7 @@
     align-items:flex-start;
     justify-content:center;
     overflow:hidden;
-    padding: 0 30px;
+    padding: 0 20px;
   }
   #tv-stage .t-main{
     width: 100%;
@@ -532,8 +539,8 @@
     min-width:0;
     padding-top: 1.5em;
   }
-  #tv-stage .t-col:first-child{ margin-right: 1.5625em; }
-  #tv-stage .t-col:last-child{ margin-left: 1.5625em; }
+  #tv-stage .t-col:first-child{ margin-right: 1em; }
+  #tv-stage .t-col:last-child{ margin-left: 1em; }
   #tv-stage .t-col .category{ margin-bottom: 1.5em; }
   #tv-stage .t-col .category:last-child{ margin-bottom: 0; }
 
@@ -541,23 +548,43 @@
     position:absolute; left:0; right:0; bottom:0;
     padding: clamp(6px,1vh,12px) 20px;
     text-align:center;
-    font-family:'Space Mono', monospace;
-    font-size: 13px; letter-spacing:1.2px; color: var(--gold);
-    opacity: 0.85;
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-size: 19px; letter-spacing:1.4px; color: var(--gold);
+    opacity: 0.95;
   }
 
   #tv-stage .category{ margin-top:0; }
   #tv-stage .ribbon-wrap{ margin-top: -1.1em; }
-  #tv-stage .ribbon{ font-size:2.1em; padding:0.4em 2.2em; }
-  #tv-stage .ribbon::after{ font-size:0.72em; margin-top:0.15em; }
-  #tv-stage .rows{ padding: 0.3em 1.2em 0.45em; }
-  #tv-stage .price-table thead th{ font-size:1.2em; padding:0.35em 0.4em 0.4em; }
-  #tv-stage .price-table tbody td{ padding:0.45em 0.3125em; }
-  #tv-stage .thc{ font-size:1.55em; }
-  #tv-stage .pname{ font-size:2.25em; }
-  #tv-stage .price{ font-size:1.95em; }
-  #tv-stage .badge-free{ font-size:1.4em; padding: 0.4em 0.85em; }
-  #tv-stage .badge-highlight{ font-size:1.5em; padding: 0.35em 0.7em; }
+  #tv-stage .ribbon{ font-size:1.8em; padding:0.34em 2em; }
+  #tv-stage .ribbon::after{ font-size:0.8em; margin-top:0.1em; }
+  #tv-stage .rows{ padding: 0.2em 1em 0.3em; }
+  #tv-stage .price-table thead th{ font-size:1.5em; padding:0.25em 0.4em 0.3em; }
+  #tv-stage .price-table tbody td{ padding:0.26em 0.3em; }
+  #tv-stage .thc{ font-size:2.1em; }
+  #tv-stage .pname{ font-size:2.5em; }
+  #tv-stage .price{ font-size:2.7em; }
+  #tv-stage .badge-free{ font-size:0.5em; padding: 0.3em 0.7em; }
+  #tv-stage .badge-highlight{ font-size:1.12em; padding: 0.04em 0.4em; }
+  #tv-stage .price-table col.col-thc{ width: 15%; }
+  #tv-stage .price-table col.col-name{ width: 41%; }
+  #tv-stage .price-table col.col-gram{ width: 8.8%; }
+  #tv-stage .price-table.pergram col.col-thc{ width: 21%; }
+  #tv-stage .price-table.pergram col.col-name{ width: 44%; }
+
+  /* ============================================================
+     DECEMBER-THEMA (tijdelijk) — sneeuw + lichtsnoer.
+     Staat automatisch aan van 1 december t/m 6 januari.
+     Uitzetten: ?snow=0 aan de link, of WINTER_THEMA = false in de code.
+     ============================================================ */
+  #winter-snow-back{ position:absolute; left:0; top:0; width:100%; height:100%; pointer-events:none; }
+  #winter-snow-front{ position:fixed; left:0; top:0; width:100vw; height:100vh; pointer-events:none; z-index:10; }
+  #winter-lights{ position:fixed; left:0; top:0; width:100vw; height:34px; pointer-events:none; z-index:11; overflow:hidden; }
+  #winter-lights svg{ display:block; width:100%; height:100%; }
+  #winter-lights .bulb{ animation: winterTwinkle 2.6s ease-in-out infinite; }
+  @keyframes winterTwinkle{
+    0%,100%{ opacity:1; }
+    50%{ opacity:0.38; }
+  }
 </style>
 </head>
 <body>
@@ -725,7 +752,7 @@ function renderCategory(cat){
 
   if (cat.perGramOnly){
     const table = document.createElement("table");
-    table.className = "price-table";
+    table.className = "price-table pergram";
     table.innerHTML = `
       <colgroup>
         <col class="col-thc"><col class="col-name"><col>
@@ -743,7 +770,7 @@ function renderCategory(cat){
     cat.items.forEach(item => {
       const tr = document.createElement("tr");
       tr.innerHTML = `
-        <td class="thc">${item.thc}${strengthDotsHtml(item)}</td>
+        <td class="thc"><span class="thc-text">${item.thc}</span>${strengthDotsHtml(item)}</td>
         <td class="pname${item.soldOut ? ' sold-out' : ''}"><span class="pname-main">${item.name}</span>${item.soldOut ? '<span class="pname-soldout-tag">Uitverkocht</span>' : ''}${item.sub ? `<br><span class="pname-sub">${item.sub}</span>` : ""}</td>
         <td class="price perg">${fmt(item.perGram)}<span class="unit">per gram</span>${item.isNew ? '<span class="pname-new-tag">Nieuw</span>' : ''}</td>
       `;
@@ -782,7 +809,7 @@ function renderCategory(cat){
             ? `<td class="price"><span class="badge-highlight">${fmt(item.prices[4])}</span>${newBadge}</td>`
             : `<td class="price">${fmt(item.prices[4])}${newBadge}</td>`);
       tr.innerHTML = `
-        <td class="thc">${item.thc}${strengthDotsHtml(item)}</td>
+        <td class="thc"><span class="thc-text">${item.thc}</span>${strengthDotsHtml(item)}</td>
         <td class="pname${item.soldOut ? ' sold-out' : ''}"><span class="pname-main">${item.name}${item.star ? ' <span class="star">*</span>' : ''}</span>${item.soldOut ? '<span class="pname-soldout-tag">Uitverkocht</span>' : ''}${item.sub ? `<br><span class="pname-sub">${item.sub}</span>` : ""}</td>
         ${priceCells}${lastCell}
       `;
@@ -1279,6 +1306,158 @@ function syncSoldOutFromSheet(){
 
 syncSoldOutFromSheet();
 setInterval(syncSoldOutFromSheet, 2 * 60 * 1000);
+
+/* ============================================================
+   DECEMBER-THEMA (tijdelijk): zacht vallende sneeuw + lichtsnoer.
+   - Automatisch actief van 1 december t/m 6 januari (daarna verdwijnt het vanzelf).
+   - Uitzetten: voeg ?snow=0 toe aan de link, of zet WINTER_THEMA op false.
+   - Altijd tonen om te testen: ?snow=1
+   De sneeuw loopt grotendeels ACHTER de kaarten en alleen zachte, vage
+   vlokken lopen eroverheen, zodat prijzen en namen goed leesbaar blijven.
+   ============================================================ */
+(function(){
+  var WINTER_THEMA = true;
+  var q = location.search;
+  var forceOn  = /[?&]snow=1(&|$)/.test(q);
+  var forceOff = /[?&]snow=0(&|$)/.test(q);
+  var now = new Date(), mo = now.getMonth() + 1, da = now.getDate();
+  var inSeason = (mo === 12) || (mo === 1 && da <= 6);
+  if (forceOff || !(forceOn || (WINTER_THEMA && inSeason))) return;
+  var isTV = document.body.classList.contains("tv");
+  try {
+    if (!isTV && !forceOn && window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  } catch(e){}
+
+  var W = 0, H = 0, S = 1;
+  var back = document.createElement("canvas"); back.id = "winter-snow-back";
+  var front = document.createElement("canvas"); front.id = "winter-snow-front";
+  var stage = document.getElementById("tv-stage");
+  if (isTV && stage){
+    stage.insertBefore(back, stage.firstChild);
+  } else {
+    var leaf = document.querySelector(".leaf-field");
+    if (leaf && leaf.parentNode){ leaf.parentNode.insertBefore(back, leaf.nextSibling); back.style.position = "fixed"; back.style.width = "100vw"; back.style.height = "100vh"; back.style.zIndex = "0"; }
+    else { document.body.appendChild(back); }
+  }
+  document.body.appendChild(front);
+  var bctx = back.getContext("2d"), fctx = front.getContext("2d");
+
+  function sprite(d, hard){
+    var c = document.createElement("canvas"); c.width = c.height = d;
+    var g = c.getContext("2d"), r = d / 2;
+    var gr = g.createRadialGradient(r, r, 0, r, r, r);
+    if (hard){
+      gr.addColorStop(0, "rgba(255,255,255,1)");
+      gr.addColorStop(0.45, "rgba(240,248,255,0.85)");
+      gr.addColorStop(1, "rgba(235,245,255,0)");
+    } else {
+      gr.addColorStop(0, "rgba(240,248,255,0.95)");
+      gr.addColorStop(0.55, "rgba(235,245,255,0.35)");
+      gr.addColorStop(1, "rgba(235,245,255,0)");
+    }
+    g.fillStyle = gr; g.beginPath(); g.arc(r, r, r, 0, Math.PI * 2); g.fill();
+    return c;
+  }
+  function crystal(d){
+    var c = document.createElement("canvas"); c.width = c.height = d;
+    var g = c.getContext("2d"), r = d / 2;
+    g.translate(r, r); g.strokeStyle = "rgba(235,246,255,0.95)"; g.lineCap = "round";
+    g.lineWidth = Math.max(1.2, d / 14);
+    for (var i = 0; i < 6; i++){
+      g.save(); g.rotate(i * Math.PI / 3);
+      g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -r * 0.92); g.stroke();
+      g.lineWidth = Math.max(1, d / 20);
+      g.beginPath(); g.moveTo(0, -r * 0.55); g.lineTo(r * 0.22, -r * 0.76); g.moveTo(0, -r * 0.55); g.lineTo(-r * 0.22, -r * 0.76); g.stroke();
+      g.lineWidth = Math.max(1.2, d / 14);
+      g.restore();
+    }
+    return c;
+  }
+  var spHard = sprite(32, true), spSoft = sprite(64, false), spBokeh = sprite(96, false), spCrystal = crystal(48);
+
+  function rnd(a, b){ return a + Math.random() * (b - a); }
+  var flakesBack = [], flakesFront = [];
+
+  function make(kind){
+    var f = { x: rnd(0, W), y: rnd(-H, H), ph: rnd(0, 6.283), fr: rnd(0.25, 0.7), rot: rnd(0, 6.283), vr: rnd(-0.4, 0.4) };
+    if (kind === "tiny"){ f.r = rnd(2.2, 4.2); f.vy = rnd(28, 52); f.sw = rnd(8, 18); f.a = rnd(0.6, 0.9); f.sp = spHard; }
+    else if (kind === "mid"){ f.r = rnd(5, 9); f.vy = rnd(38, 66); f.sw = rnd(12, 26); f.a = rnd(0.4, 0.7); f.sp = spSoft; }
+    else if (kind === "crystal"){ f.r = rnd(9, 15); f.vy = rnd(22, 38); f.sw = rnd(10, 22); f.a = rnd(0.5, 0.8); f.sp = spCrystal; }
+    else if (kind === "fsoft"){ f.r = rnd(4, 8); f.vy = rnd(34, 62); f.sw = rnd(10, 24); f.a = rnd(0.14, 0.26); f.sp = spSoft; }
+    else { f.r = rnd(16, 34); f.vy = rnd(46, 80); f.sw = rnd(14, 30); f.a = rnd(0.07, 0.15); f.sp = spBokeh; }
+    f.kind = kind;
+    return f;
+  }
+  function populate(){
+    var area = Math.max(W * H, 300000), base = area / 21000;
+    flakesBack = []; flakesFront = [];
+    var i, nT = Math.round(Math.min(base, 160)), nM = Math.round(nT * 0.45), nC = Math.round(Math.max(6, nT * 0.14)), nB = Math.round(Math.max(8, nT * 0.2)), nF = Math.round(nT * 0.45);
+    for (i = 0; i < nT; i++) flakesBack.push(make("tiny"));
+    for (i = 0; i < nM; i++) flakesBack.push(make("mid"));
+    for (i = 0; i < nC; i++) flakesBack.push(make("crystal"));
+    for (i = 0; i < nB; i++) flakesFront.push(make("bokeh"));
+    for (i = 0; i < nF; i++) flakesFront.push(make("fsoft"));
+  }
+
+  function lights(){
+    var old = document.getElementById("winter-lights"); if (old) old.remove();
+    var box = document.createElement("div"); box.id = "winter-lights";
+    var seg = Math.max(70, Math.round(86 * S)), n = Math.ceil(W / seg) + 1, cols = ["#ff5a4e", "#ffd25a", "#5fd1ac", "#6aa8ff", "#ff8fd0"];
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + W + ' 34" preserveAspectRatio="none">';
+    var wire = "", bulbs = "";
+    for (var i = 0; i < n; i++){
+      var x0 = i * seg, mx = x0 + seg / 2;
+      wire += "M" + x0 + ",1 Q" + mx + ",21 " + (x0 + seg) + ",1 ";
+      if (Math.abs(mx - W / 2) > 110 * S){
+        var c = cols[i % cols.length];
+        bulbs += '<g class="bulb" style="animation-delay:' + ((i * 0.37) % 2.6).toFixed(2) + 's"><rect x="' + (mx - 2) + '" y="8.5" width="4" height="4" rx="1" fill="#1a2b26"/>'
+              +  '<ellipse cx="' + mx + '" cy="16" rx="4" ry="5.2" fill="' + c + '"/><ellipse cx="' + mx + '" cy="16" rx="9" ry="10" fill="' + c + '" opacity="0.18"/></g>';
+      }
+    }
+    svg += '<path d="' + wire + '" fill="none" stroke="#0b1a16" stroke-width="1.6" opacity="0.85"/>' + bulbs + "</svg>";
+    box.innerHTML = svg; document.body.appendChild(box);
+  }
+
+  function resize(){
+    W = window.innerWidth || 1920; H = window.innerHeight || 1080; S = Math.max(0.6, H / 1080);
+    back.width = front.width = W; back.height = front.height = H;
+    populate();
+  }
+  resize();
+  window.addEventListener("resize", resize);
+
+  function draw(ctx, list, t, dt){
+    ctx.clearRect(0, 0, W, H);
+    for (var i = 0; i < list.length; i++){
+      var f = list[i], sz = f.r * 2 * S;
+      f.y += f.vy * dt * S;
+      f.x += (Math.sin(t * f.fr + f.ph) * f.sw) * dt * S;
+      f.rot += f.vr * dt;
+      if (f.y - sz > H){ f.y = -sz; f.x = rnd(0, W); }
+      if (f.x < -sz) f.x = W + sz; else if (f.x > W + sz) f.x = -sz;
+      ctx.globalAlpha = f.a;
+      if (f.kind === "crystal"){
+        ctx.save(); ctx.translate(f.x, f.y); ctx.rotate(f.rot);
+        ctx.drawImage(f.sp, -sz / 2, -sz / 2, sz, sz); ctx.restore();
+      } else {
+        ctx.drawImage(f.sp, f.x - sz / 2, f.y - sz / 2, sz, sz);
+      }
+    }
+    ctx.globalAlpha = 1;
+  }
+  var last = 0;
+  function frame(ts){
+    requestAnimationFrame(frame);
+    if (document.hidden) return;
+    if (ts - last < 32) return;
+    var dt = last ? Math.min((ts - last) / 1000, 0.1) : 0.033;
+    last = ts;
+    var t = ts / 1000;
+    draw(bctx, flakesBack, t, dt);
+    draw(fctx, flakesFront, t, dt);
+  }
+  requestAnimationFrame(frame);
+})();
 </script>
 
 </body>
