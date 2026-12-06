@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Coffeeshop Green Guys — Menukaart 2 (Hash, Joints, Edibles, Others)</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Epilogue:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Epilogue:wght@400;500;600;700;800&family=Barlow+Condensed:wght@400;500;600;700&display=swap');
 
   :root{
     --bg-0: #0a201c;
@@ -118,7 +118,7 @@
   .ribbon::after{
     content: attr(data-sub);
     display:block;
-    font-family:'Space Mono', monospace;
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
     font-style:normal;
     font-weight:400;
     font-size: 9.5px;
@@ -148,8 +148,8 @@
   }
 
   .price-table thead th{
-    font-family:'Space Mono', monospace;
-    font-size: clamp(10px,0.95vw,12px);
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-size: clamp(13px,1.2vw,16px);
     text-transform: uppercase;
     letter-spacing: 1px;
     color: var(--accent);
@@ -180,15 +180,15 @@
   .price-table tbody tr:hover{ background: rgba(255,255,255,0.05); }
 
   .thc{
-    font-family:'Space Mono', monospace;
-    font-size: clamp(11px,1vw,13px);
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-size: clamp(14px,1.3vw,18px);
     font-weight:700;
     color: #b9d6c4;
     padding-left: 4px !important;
   }
   .pname{
     font-weight:700;
-    font-size: clamp(15px,1.55vw,20px);
+    font-size: clamp(17px,1.75vw,24px);
     color: var(--cream);
   }
   .pname .star{ color: var(--free); }
@@ -201,7 +201,7 @@
   .pname-soldout-tag{
     display:inline-block;
     margin-left: 8px;
-    font-family:'Space Mono', monospace;
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
     font-size: 0.62em;
     font-weight:700;
     letter-spacing: 0.5px;
@@ -231,9 +231,9 @@
   #tv-stage .strength-dots{ font-size: 0.55em; letter-spacing: 2.5px; }
   .price{
     text-align:center;
-    font-family:'Space Mono', monospace;
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
     font-weight:700;
-    font-size: clamp(14px,1.35vw,18px);
+    font-size: clamp(19px,1.85vw,26px);
     color: var(--cream);
   }
   .price:last-child{ text-align:center; color: var(--gold); }
@@ -296,7 +296,7 @@
   /* Merken-vergelijkingstabel (Others: papers per merk) */
   .price-table.brand-matrix col.col-name-wide{ width: 42%; }
   .price-table.brand-matrix col.col-brand{ width: auto; }
-  .price-table.brand-matrix thead th{ text-align:center; }
+  .price-table.brand-matrix thead th{ text-align:center; letter-spacing:0.3px; padding-left:2px; padding-right:2px; }
   .price-table.brand-matrix thead th.th-name{ text-align:left; }
   .price-table.brand-matrix tbody td.price{ text-align:center; color: var(--cream); font-weight:600; }
   .pname-sub-inline{
@@ -328,13 +328,13 @@
   .accessory-row:last-child{ border-bottom:none; }
   .accessory-name{
     font-weight:600;
-    font-size: clamp(14px,1.2vw,17px);
+    font-size: clamp(16px,1.5vw,21px);
     color: var(--cream);
   }
   .accessory-price{
-    font-family:'Space Mono', monospace;
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
     font-weight:700;
-    font-size: clamp(14px,1.2vw,17px);
+    font-size: clamp(19px,1.8vw,25px);
     color: var(--gold);
     white-space:nowrap;
   }
@@ -344,8 +344,8 @@
     position:relative; z-index:1;
     text-align:center;
     padding: 8px 20px 44px;
-    font-family:'Space Mono', monospace;
-    font-size: clamp(11px,1.1vw,13px);
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-size: clamp(14px,1.3vw,17px);
     letter-spacing: 1px;
     color: var(--gold);
   }
@@ -480,7 +480,7 @@
     border-radius: 6px;
     padding: 6px 7px;
     font-size: 12.5px;
-    font-family:'Space Mono', monospace;
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
   }
   .edit-item .flags{
     display:flex; gap:14px; align-items:center;
@@ -562,10 +562,10 @@
   #tv-stage .t-header{
     position:absolute; top:0; left:0; right:0;
     text-align:center;
-    padding: clamp(10px,1.6vh,22px) 20px clamp(6px,1vh,12px);
+    padding: clamp(8px,1.2vh,16px) 20px clamp(4px,0.6vh,8px);
   }
   #tv-stage .t-logo{
-    width: min(150px, 12vw);
+    width: min(112px, 9vw);
     height: auto;
     margin: 0 auto;
     display:block;
@@ -578,7 +578,7 @@
     align-items:flex-start;
     justify-content:center;
     overflow:hidden;
-    padding: 0 30px;
+    padding: 0 20px;
   }
   #tv-stage .t-main{
     width: 100%;
@@ -593,8 +593,8 @@
     min-width:0;
     padding-top: 1.3em;
   }
-  #tv-stage .t-col:first-child{ margin-right: 1.5625em; }
-  #tv-stage .t-col:last-child{ margin-left: 1.5625em; }
+  #tv-stage .t-col:first-child{ margin-right: 1em; }
+  #tv-stage .t-col:last-child{ margin-left: 1em; }
   #tv-stage .t-col .category{ margin-bottom: 1.5em; }
   #tv-stage .t-col .category:last-child{ margin-bottom: 0; }
 
@@ -602,35 +602,50 @@
     position:absolute; left:0; right:0; bottom:0;
     padding: clamp(6px,1vh,12px) 20px;
     text-align:center;
-    font-family:'Space Mono', monospace;
-    font-size: 13px; letter-spacing:1.2px; color: var(--gold);
+    font-family:'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-size: 19px; letter-spacing:1.2px; color: var(--gold);
     opacity: 0.85;
   }
 
   #tv-stage .category{ margin-top:0; }
   #tv-stage .ribbon-wrap{ margin-top: -1em; }
-  #tv-stage .ribbon{ font-size:1.7em; padding:0.35em 2.2em; }
+  #tv-stage .ribbon{ font-size:1.7em; padding:0.3em 2em; }
   #tv-stage .ribbon::after{ font-size:0.72em; margin-top:0.12em; }
-  #tv-stage .rows{ padding: 0.2em 1.2em 0.3em; }
-  #tv-stage .price-table thead th{ font-size:1.4em; padding:0.25em 0.4em 0.3em; }
-  #tv-stage .price-table tbody td{ padding:0.32em 0.3125em; }
+  #tv-stage .rows{ padding: 0.2em 1em 0.3em; }
+  #tv-stage .price-table thead th{ font-size:1.55em; padding:0.25em 0.4em 0.3em; }
+  #tv-stage .price-table tbody td{ padding:0.26em 0.28em; }
   #tv-stage .row-divider td{ padding: 0.22em 0 !important; }
-  #tv-stage .thc{ font-size:1.55em; }
-  #tv-stage .pname{ font-size:2.25em; }
-  #tv-stage .price{ font-size:2em; }
-  #tv-stage .badge-free{ font-size:1.45em; padding: 0.4em 0.85em; }
-  #tv-stage .badge-highlight{ font-size:1.65em; padding: 0.35em 0.7em; }
+  #tv-stage .thc{ font-size:2em; }
+  #tv-stage .pname{ font-size:2.5em; }
+  #tv-stage .price{ font-size:2.7em; }
+  #tv-stage .badge-free{ font-size:0.55em; padding: 0.3em 0.7em; }
+  #tv-stage .badge-highlight{ font-size:1.12em; padding: 0.04em 0.4em; }
 
 
   /* Nieuwe elementen (Others-combo, spanning-prijzen) ook mee laten
      schalen met de automatische TV-pasgrootte, i.p.v. vaste px-waarden. */
   #tv-stage .accessory-list-wrap{ padding: 0.3em 1.3em 1em; gap: 1.6em; }
-  #tv-stage .accessory-row{ padding: 0.5em 0; }
-  #tv-stage .accessory-name{ font-size: 1.2em; }
-  #tv-stage .accessory-price{ font-size: 1.2em; }
-  #tv-stage .price-table.brand-matrix tbody td.price{ font-size: 1.2em; }
-  #tv-stage .price-span{ font-size: 2em; }
+  #tv-stage .accessory-row{ padding: 0.4em 0; }
+  #tv-stage .accessory-name{ font-size: 1.75em; }
+  #tv-stage .accessory-price{ font-size: 2.1em; }
+  #tv-stage .price-table.brand-matrix tbody td.price{ font-size: 2.2em; }
+  #tv-stage .price-span{ font-size: 2.7em; }
   #tv-stage .pname-sub-inline{ font-size: 0.8em; }
+
+  /* ============================================================
+     DECEMBER-THEMA (tijdelijk) — sneeuw + lichtsnoer.
+     Staat automatisch aan van 1 december t/m 6 januari.
+     Uitzetten: ?snow=0 aan de link, of WINTER_THEMA = false in de code.
+     ============================================================ */
+  #winter-snow-back{ position:absolute; left:0; top:0; width:100%; height:100%; pointer-events:none; }
+  #winter-snow-front{ position:fixed; left:0; top:0; width:100vw; height:100vh; pointer-events:none; z-index:10; }
+  #winter-lights{ position:fixed; left:0; top:0; width:100vw; height:34px; pointer-events:none; z-index:11; overflow:hidden; }
+  #winter-lights svg{ display:block; width:100%; height:100%; }
+  #winter-lights .bulb{ animation: winterTwinkle 2.6s ease-in-out infinite; }
+  @keyframes winterTwinkle{
+    0%,100%{ opacity:1; }
+    50%{ opacity:0.38; }
+  }
 </style>
 </head>
 <body>
@@ -1498,6 +1513,158 @@ function syncSoldOutFromSheet(){
 
 syncSoldOutFromSheet();
 setInterval(syncSoldOutFromSheet, 2 * 60 * 1000);
+
+/* ============================================================
+   DECEMBER-THEMA (tijdelijk): zacht vallende sneeuw + lichtsnoer.
+   - Automatisch actief van 1 december t/m 6 januari (daarna verdwijnt het vanzelf).
+   - Uitzetten: voeg ?snow=0 toe aan de link, of zet WINTER_THEMA op false.
+   - Altijd tonen om te testen: ?snow=1
+   De sneeuw loopt grotendeels ACHTER de kaarten en alleen zachte, vage
+   vlokken lopen eroverheen, zodat prijzen en namen goed leesbaar blijven.
+   ============================================================ */
+(function(){
+  var WINTER_THEMA = true;
+  var q = location.search;
+  var forceOn  = /[?&]snow=1(&|$)/.test(q);
+  var forceOff = /[?&]snow=0(&|$)/.test(q);
+  var now = new Date(), mo = now.getMonth() + 1, da = now.getDate();
+  var inSeason = (mo === 12) || (mo === 1 && da <= 6);
+  if (forceOff || !(forceOn || (WINTER_THEMA && inSeason))) return;
+  var isTV = document.body.classList.contains("tv");
+  try {
+    if (!isTV && !forceOn && window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  } catch(e){}
+
+  var W = 0, H = 0, S = 1;
+  var back = document.createElement("canvas"); back.id = "winter-snow-back";
+  var front = document.createElement("canvas"); front.id = "winter-snow-front";
+  var stage = document.getElementById("tv-stage");
+  if (isTV && stage){
+    stage.insertBefore(back, stage.firstChild);
+  } else {
+    var leaf = document.querySelector(".leaf-field");
+    if (leaf && leaf.parentNode){ leaf.parentNode.insertBefore(back, leaf.nextSibling); back.style.position = "fixed"; back.style.width = "100vw"; back.style.height = "100vh"; back.style.zIndex = "0"; }
+    else { document.body.appendChild(back); }
+  }
+  document.body.appendChild(front);
+  var bctx = back.getContext("2d"), fctx = front.getContext("2d");
+
+  function sprite(d, hard){
+    var c = document.createElement("canvas"); c.width = c.height = d;
+    var g = c.getContext("2d"), r = d / 2;
+    var gr = g.createRadialGradient(r, r, 0, r, r, r);
+    if (hard){
+      gr.addColorStop(0, "rgba(255,255,255,1)");
+      gr.addColorStop(0.45, "rgba(240,248,255,0.85)");
+      gr.addColorStop(1, "rgba(235,245,255,0)");
+    } else {
+      gr.addColorStop(0, "rgba(240,248,255,0.95)");
+      gr.addColorStop(0.55, "rgba(235,245,255,0.35)");
+      gr.addColorStop(1, "rgba(235,245,255,0)");
+    }
+    g.fillStyle = gr; g.beginPath(); g.arc(r, r, r, 0, Math.PI * 2); g.fill();
+    return c;
+  }
+  function crystal(d){
+    var c = document.createElement("canvas"); c.width = c.height = d;
+    var g = c.getContext("2d"), r = d / 2;
+    g.translate(r, r); g.strokeStyle = "rgba(235,246,255,0.95)"; g.lineCap = "round";
+    g.lineWidth = Math.max(1.2, d / 14);
+    for (var i = 0; i < 6; i++){
+      g.save(); g.rotate(i * Math.PI / 3);
+      g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -r * 0.92); g.stroke();
+      g.lineWidth = Math.max(1, d / 20);
+      g.beginPath(); g.moveTo(0, -r * 0.55); g.lineTo(r * 0.22, -r * 0.76); g.moveTo(0, -r * 0.55); g.lineTo(-r * 0.22, -r * 0.76); g.stroke();
+      g.lineWidth = Math.max(1.2, d / 14);
+      g.restore();
+    }
+    return c;
+  }
+  var spHard = sprite(32, true), spSoft = sprite(64, false), spBokeh = sprite(96, false), spCrystal = crystal(48);
+
+  function rnd(a, b){ return a + Math.random() * (b - a); }
+  var flakesBack = [], flakesFront = [];
+
+  function make(kind){
+    var f = { x: rnd(0, W), y: rnd(-H, H), ph: rnd(0, 6.283), fr: rnd(0.25, 0.7), rot: rnd(0, 6.283), vr: rnd(-0.4, 0.4) };
+    if (kind === "tiny"){ f.r = rnd(2.2, 4.2); f.vy = rnd(28, 52); f.sw = rnd(8, 18); f.a = rnd(0.6, 0.9); f.sp = spHard; }
+    else if (kind === "mid"){ f.r = rnd(5, 9); f.vy = rnd(38, 66); f.sw = rnd(12, 26); f.a = rnd(0.4, 0.7); f.sp = spSoft; }
+    else if (kind === "crystal"){ f.r = rnd(9, 15); f.vy = rnd(22, 38); f.sw = rnd(10, 22); f.a = rnd(0.5, 0.8); f.sp = spCrystal; }
+    else if (kind === "fsoft"){ f.r = rnd(4, 8); f.vy = rnd(34, 62); f.sw = rnd(10, 24); f.a = rnd(0.14, 0.26); f.sp = spSoft; }
+    else { f.r = rnd(16, 34); f.vy = rnd(46, 80); f.sw = rnd(14, 30); f.a = rnd(0.07, 0.15); f.sp = spBokeh; }
+    f.kind = kind;
+    return f;
+  }
+  function populate(){
+    var area = Math.max(W * H, 300000), base = area / 21000;
+    flakesBack = []; flakesFront = [];
+    var i, nT = Math.round(Math.min(base, 160)), nM = Math.round(nT * 0.45), nC = Math.round(Math.max(6, nT * 0.14)), nB = Math.round(Math.max(8, nT * 0.2)), nF = Math.round(nT * 0.45);
+    for (i = 0; i < nT; i++) flakesBack.push(make("tiny"));
+    for (i = 0; i < nM; i++) flakesBack.push(make("mid"));
+    for (i = 0; i < nC; i++) flakesBack.push(make("crystal"));
+    for (i = 0; i < nB; i++) flakesFront.push(make("bokeh"));
+    for (i = 0; i < nF; i++) flakesFront.push(make("fsoft"));
+  }
+
+  function lights(){
+    var old = document.getElementById("winter-lights"); if (old) old.remove();
+    var box = document.createElement("div"); box.id = "winter-lights";
+    var seg = Math.max(70, Math.round(86 * S)), n = Math.ceil(W / seg) + 1, cols = ["#ff5a4e", "#ffd25a", "#5fd1ac", "#6aa8ff", "#ff8fd0"];
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + W + ' 34" preserveAspectRatio="none">';
+    var wire = "", bulbs = "";
+    for (var i = 0; i < n; i++){
+      var x0 = i * seg, mx = x0 + seg / 2;
+      wire += "M" + x0 + ",1 Q" + mx + ",21 " + (x0 + seg) + ",1 ";
+      if (Math.abs(mx - W / 2) > 110 * S){
+        var c = cols[i % cols.length];
+        bulbs += '<g class="bulb" style="animation-delay:' + ((i * 0.37) % 2.6).toFixed(2) + 's"><rect x="' + (mx - 2) + '" y="8.5" width="4" height="4" rx="1" fill="#1a2b26"/>'
+              +  '<ellipse cx="' + mx + '" cy="16" rx="4" ry="5.2" fill="' + c + '"/><ellipse cx="' + mx + '" cy="16" rx="9" ry="10" fill="' + c + '" opacity="0.18"/></g>';
+      }
+    }
+    svg += '<path d="' + wire + '" fill="none" stroke="#0b1a16" stroke-width="1.6" opacity="0.85"/>' + bulbs + "</svg>";
+    box.innerHTML = svg; document.body.appendChild(box);
+  }
+
+  function resize(){
+    W = window.innerWidth || 1920; H = window.innerHeight || 1080; S = Math.max(0.6, H / 1080);
+    back.width = front.width = W; back.height = front.height = H;
+    populate();
+  }
+  resize();
+  window.addEventListener("resize", resize);
+
+  function draw(ctx, list, t, dt){
+    ctx.clearRect(0, 0, W, H);
+    for (var i = 0; i < list.length; i++){
+      var f = list[i], sz = f.r * 2 * S;
+      f.y += f.vy * dt * S;
+      f.x += (Math.sin(t * f.fr + f.ph) * f.sw) * dt * S;
+      f.rot += f.vr * dt;
+      if (f.y - sz > H){ f.y = -sz; f.x = rnd(0, W); }
+      if (f.x < -sz) f.x = W + sz; else if (f.x > W + sz) f.x = -sz;
+      ctx.globalAlpha = f.a;
+      if (f.kind === "crystal"){
+        ctx.save(); ctx.translate(f.x, f.y); ctx.rotate(f.rot);
+        ctx.drawImage(f.sp, -sz / 2, -sz / 2, sz, sz); ctx.restore();
+      } else {
+        ctx.drawImage(f.sp, f.x - sz / 2, f.y - sz / 2, sz, sz);
+      }
+    }
+    ctx.globalAlpha = 1;
+  }
+  var last = 0;
+  function frame(ts){
+    requestAnimationFrame(frame);
+    if (document.hidden) return;
+    if (ts - last < 32) return;
+    var dt = last ? Math.min((ts - last) / 1000, 0.1) : 0.033;
+    last = ts;
+    var t = ts / 1000;
+    draw(bctx, flakesBack, t, dt);
+    draw(fctx, flakesFront, t, dt);
+  }
+  requestAnimationFrame(frame);
+})();
 </script>
 
 </body>
