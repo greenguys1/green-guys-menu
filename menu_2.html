@@ -559,7 +559,7 @@
   #tv-stage .ribbon::after{ font-size:0.8em; margin-top:0.1em; }
   #tv-stage .rows{ padding: 0.2em 1em 0.3em; }
   #tv-stage .price-table thead th{ font-size:1.5em; padding:0.25em 0.4em 0.3em; }
-  #tv-stage .price-table tbody td{ padding:0.26em 0.3em; }
+  #tv-stage .price-table tbody td{ padding:calc(0.26em + var(--xp, 0em)) 0.3em; }
   #tv-stage .thc{ font-size:2.1em; }
   #tv-stage .pname{ font-size:2.5em; }
   #tv-stage .price{ font-size:2.7em; }
@@ -1125,6 +1125,7 @@ if (__qsMatch){
     const availH = zones.availH * 0.97;
     if (availH <= 0) return;
     const cols = tvMain.children;
+    tvMain.style.setProperty("--xp", "0em");
     let lo = 5, hi = 95, best = lo;
     for (let i = 0; i < 14; i++){
       const mid = (lo + hi) / 2;
@@ -1136,6 +1137,20 @@ if (__qsMatch){
       if (maxColH <= availH){ best = mid; lo = mid; } else { hi = mid; }
     }
     tvMain.style.fontSize = (best * 0.9) + "px"; /* 0.9 = bewust ~10% kleiner dan maximaal */
+    /* Overgebleven ruimte onderaan automatisch opvullen: rijen krijgen er
+       net zoveel extra lucht bij als er past (--xp), tot de kolom vol is. */
+    tvMain.style.setProperty("--xp", "0em");
+    (function(){
+      let a = 0, b = 1.1;
+      for (let k = 0; k < 12; k++){
+        const m = (a + b) / 2;
+        tvMain.style.setProperty("--xp", m + "em");
+        let h = 0;
+        for (let c = 0; c < cols.length; c++){ if (cols[c].scrollHeight > h) h = cols[c].scrollHeight; }
+        if (h <= availH) a = m; else b = m;
+      }
+      tvMain.style.setProperty("--xp", a + "em");
+    })();
     layoutTvZones();
 
     /* Verificatie na een ECHTE herteken-cyclus: sommige (kiosk-)browsers
